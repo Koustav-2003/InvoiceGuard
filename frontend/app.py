@@ -13,6 +13,8 @@ load_dotenv(ROOT / ".env")
 BASE = os.getenv("BACKEND_URL", f"http://127.0.0.1:{os.getenv('API_PORT', '8000')}").rstrip("/")
 
 st.set_page_config(page_title="InvoiceGuard", page_icon="🛡️", layout="wide")
+if os.getenv("INVOICEGUARD_CLOUD_DEMO") == "1":
+    st.warning("Public demo: everyone shares this data, which may be erased on restart. Use synthetic invoices only.")
 st.markdown("""
 <style>
 .stApp {background:#0b1020;color:#e8edff}
