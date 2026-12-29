@@ -1,0 +1,6 @@
+INVOICE
+Vendor: BluePeak Cloud
+Invoice Number: BP-2026-302
+Po Number: PO-1004
+Amount: 299.50
+Currency: USD

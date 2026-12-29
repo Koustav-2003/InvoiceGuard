@@ -1,0 +1,6 @@
+INVOICE
+Vendor: Northstar Office Supplies
+Invoice Number: NS-2026-001
+Po Number: PO-1001
+Amount: 12500.00
+Currency: INR
